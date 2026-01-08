@@ -1,0 +1,23 @@
+# Dependency directory
+node_modules/
+
+# Build artifacts
+dist/
+build/
+.next/
+
+# Environment variables
+.env
+.env.local
+
+# Logs and temporary files
+npm-debug.log*
+yarn-debug.log*
+.log
+.tmp
+
+# IDE specific files (optional, can be global)
+.vscode/
+.idea/
+.DS_Store # macOS specific
+Thumbs.db # Windows specific
